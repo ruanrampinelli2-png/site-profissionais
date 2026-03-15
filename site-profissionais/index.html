@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mão na Obra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Mão na Obra</h1>
+<p>Encontre profissionais perto de você</p>
+</header>
+
+<div class="container">
+
+<h2>Preciso de um profissional</h2>
+
+<input id="clienteNome" placeholder="Seu nome">
+<select id="clienteServico">
+<option>Pedreiro</option>
+<option>Pintor</option>
+<option>Eletricista</option>
+<option>Encanador</option>
+</select>
+
+<textarea id="clienteDescricao" placeholder="Descreva o serviço"></textarea>
+
+<button onclick="enviarPedido()">Enviar pedido</button>
+
+<hr>
+
+<h2>Profissionais cadastrados</h2>
+
+<div id="listaProfissionais"></div>
+
+<br>
+
+<a href="login.html">
+<button>Área Administrador</button>
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
